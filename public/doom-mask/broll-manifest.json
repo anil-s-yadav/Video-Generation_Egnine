@@ -1,0 +1,14 @@
+{
+  "source": "public/doom-mask/Avengers-Doomsday-trailer.mp4",
+  "outputDir": "public/doom-mask/clips",
+  "clips": [
+    { "filename": "doom-cathedral.mp4", "startSec": 85.0, "durationSec": 4.0 },
+    { "filename": "steve-rogers.mp4", "startSec": 45.8, "durationSec": 2.0 },
+    { "filename": "thor-lightning.mp4", "startSec": 134.0, "durationSec": 1.2 },
+    { "filename": "fantastic-four.mp4", "startSec": 43.2, "durationSec": 2.2 },
+    { "filename": "xmen-cyclops.mp4", "startSec": 115.0, "durationSec": 1.0 },
+    { "filename": "doom-energy-hand.mp4", "startSec": 132.0, "durationSec": 2.0 },
+    { "filename": "doomsday-logo.mp4", "startSec": 169.5, "durationSec": 3.0 },
+    { "filename": "ending-tower.mp4", "startSec": 175.6, "durationSec": 3.0 }
+  ]
+}
