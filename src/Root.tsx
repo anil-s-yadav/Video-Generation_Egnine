@@ -72,7 +72,7 @@ import leavePeopleTimeline from "./data/leave_people_psycology_timeline.json";
 // __AUTO_EPISODE_IMPORTS__
 
 export const RemotionRoot: React.FC = () => {
-  const fps = defaultProjectConfig.fps || 60;
+  const fps = defaultProjectConfig.fps || 30;
   const totalDuration = calculateTotalFrames(
     defaultProjectConfig.scenes,
     fps
@@ -81,7 +81,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       {/* __AUTO_EPISODES__ */}
-      {/* --- Dark Psychology: Sunk Cost Fallacy Short (1080x1920, 60fps) --- */}
+      {/* --- Dark Psychology: Sunk Cost Fallacy Short (1080x1920, 30fps) --- */}
       <Composition
         id="LeavePeoplePsycologyShort"
         component={LeavePeoplePsycologyShort}
@@ -334,7 +334,7 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={defaultProjectConfig}
         calculateMetadata={({ props }) => {
-          const currentFps = props.fps || 60;
+          const currentFps = props.fps || 30;
           return {
             durationInFrames: calculateTotalFrames(props.scenes, currentFps),
             fps: currentFps,
@@ -359,7 +359,7 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         defaultProps={defaultProjectConfig}
         calculateMetadata={({ props }) => {
-          const currentFps = props.fps || 60;
+          const currentFps = props.fps || 30;
           return {
             durationInFrames: calculateTotalFrames(props.scenes, currentFps),
             fps: currentFps,

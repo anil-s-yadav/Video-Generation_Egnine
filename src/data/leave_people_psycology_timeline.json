@@ -1,19 +1,19 @@
 {
   "slug": "leave-people-psycology",
-  "fps": 60,
+  "fps": 30,
   "audioFile": "leave-people-psycology/vo_master.wav",
   "totalDurationSec": 46.734,
-  "totalFrames": 2804,
+  "totalFrames": 1402,
   "bgmSwitches": [
     {
       "fromFrame": 0,
-      "durationFrames": 1581,
+      "durationFrames": 790,
       "bgmKey": "suspenseMystery",
       "volume": 0.25
     },
     {
-      "fromFrame": 1581,
-      "durationFrames": 1223,
+      "fromFrame": 790,
+      "durationFrames": 612,
       "bgmKey": "darkControlBeat",
       "volume": 0.27
     }
@@ -24,29 +24,29 @@
       "name": "Scene01",
       "clip": "leave-people-psycology/clips/01_hook_unable_to_leave.mp4",
       "startFrame": 0,
-      "endFrame": 273,
-      "durationFrames": 274,
+      "endFrame": 136,
+      "durationFrames": 137,
       "startSec": 0.0,
       "endSec": 4.567,
       "sfx": [
         {
           "file": "whoosh.wav",
           "from": 0,
-          "durationInFrames": 16,
+          "durationInFrames": 8,
           "volume": 0.2
         },
         {
           "file": "ui-pop.mp3",
-          "from": 180,
-          "durationInFrames": 10,
+          "from": 90,
+          "durationInFrames": 5,
           "volume": 0.2
         }
       ],
       "overlays": [
         {
           "type": "pill",
-          "atFrame": 180,
-          "durationFrames": 90,
+          "atFrame": 90,
+          "durationFrames": 45,
           "topPct": 20.0,
           "title": "SUBSCRIBE",
           "borderColor": "rgba(255, 255, 255, 0.45)",
@@ -55,7 +55,7 @@
       ],
       "punchSteps": [
         {
-          "atFrame": 180,
+          "atFrame": 90,
           "scale": 1.08,
           "originX": "center",
           "originY": "40%"
@@ -70,16 +70,16 @@
       "id": 2,
       "name": "Scene02",
       "clip": "leave-people-psycology/clips/02_stuck_unvalued_pain.mp4",
-      "startFrame": 274,
-      "endFrame": 579,
-      "durationFrames": 306,
+      "startFrame": 137,
+      "endFrame": 289,
+      "durationFrames": 153,
       "startSec": 4.567,
       "endSec": 9.667,
       "sfx": [],
       "overlays": [],
       "punchSteps": [
         {
-          "atFrame": 259,
+          "atFrame": 130,
           "scale": 1.1,
           "originX": "center",
           "originY": "42%"
@@ -100,36 +100,36 @@
       "id": 3,
       "name": "Scene03",
       "clip": "leave-people-psycology/clips/03_truth_not_love_sunk_cost.mp4",
-      "startFrame": 580,
-      "endFrame": 905,
-      "durationFrames": 326,
+      "startFrame": 290,
+      "endFrame": 452,
+      "durationFrames": 163,
       "startSec": 9.667,
       "endSec": 15.1,
       "sfx": [
         {
           "file": "whoosh.wav",
           "from": 0,
-          "durationInFrames": 16,
+          "durationInFrames": 8,
           "volume": 0.18
         },
         {
           "file": "sub_boom.wav",
-          "from": 90,
-          "durationInFrames": 38,
+          "from": 45,
+          "durationInFrames": 19,
           "volume": 0.24
         },
         {
           "file": "typewriter_sub.wav",
-          "from": 228,
-          "durationInFrames": 26,
+          "from": 114,
+          "durationInFrames": 13,
           "volume": 0.16
         }
       ],
       "overlays": [
         {
           "type": "flash-text",
-          "atFrame": 90,
-          "durationFrames": 76,
+          "atFrame": 45,
+          "durationFrames": 38,
           "topPct": 19.0,
           "text": "प्यार नहीं ❌",
           "color": "#FF2A2A",
@@ -137,7 +137,7 @@
         },
         {
           "type": "pill",
-          "atFrame": 171,
+          "atFrame": 86,
           "topPct": 19.0,
           "title": "SUNK COST FALLACY",
           "borderColor": "#FFD700",
@@ -146,7 +146,7 @@
       ],
       "punchSteps": [
         {
-          "atFrame": 90,
+          "atFrame": 45,
           "scale": 1.1,
           "originX": "center",
           "originY": "44%",
@@ -162,16 +162,16 @@
       "id": 4,
       "name": "Scene04",
       "clip": "leave-people-psycology/clips/04_investing_years_emotions.mp4",
-      "startFrame": 906,
-      "endFrame": 1260,
-      "durationFrames": 355,
+      "startFrame": 453,
+      "endFrame": 630,
+      "durationFrames": 178,
       "startSec": 15.1,
-      "endSec": 21.017,
+      "endSec": 21.033,
       "sfx": [],
       "overlays": [],
       "punchSteps": [
         {
-          "atFrame": 281,
+          "atFrame": 140,
           "scale": 1.08,
           "originX": "center",
           "originY": "44%"
@@ -192,23 +192,23 @@
       "id": 5,
       "name": "Scene05",
       "clip": "leave-people-psycology/clips/05_bad_movie_theater_trap.mp4",
-      "startFrame": 1261,
-      "endFrame": 1580,
-      "durationFrames": 320,
-      "startSec": 21.017,
-      "endSec": 26.35,
+      "startFrame": 631,
+      "endFrame": 789,
+      "durationFrames": 159,
+      "startSec": 21.033,
+      "endSec": 26.333,
       "sfx": [
         {
           "file": "projector_crackle.wav",
           "from": 0,
-          "durationInFrames": 320,
+          "durationInFrames": 159,
           "volume": 0.18
         }
       ],
       "overlays": [],
       "punchSteps": [
         {
-          "atFrame": 219,
+          "atFrame": 110,
           "scale": 1.1,
           "originX": "center",
           "originY": "40%"
@@ -220,7 +220,7 @@
       "crop": "veo",
       "flicker": {
         "fromFrame": 0,
-        "toFrame": 320,
+        "toFrame": 159,
         "intensity": 0.1
       }
     },
@@ -228,35 +228,35 @@
       "id": 6,
       "name": "Scene06",
       "clip": "leave-people-psycology/clips/06_twist_wait_value_reverse.mp4",
-      "startFrame": 1581,
-      "endFrame": 1913,
-      "durationFrames": 333,
-      "startSec": 26.35,
+      "startFrame": 790,
+      "endFrame": 956,
+      "durationFrames": 167,
+      "startSec": 26.333,
       "endSec": 31.9,
       "sfx": [
         {
           "file": "whoosh.wav",
           "from": 0,
-          "durationInFrames": 16,
+          "durationInFrames": 8,
           "volume": 0.2
         },
         {
           "file": "sub_boom.wav",
-          "from": 291,
-          "durationInFrames": 38,
+          "from": 146,
+          "durationInFrames": 19,
           "volume": 0.24
         },
         {
           "file": "fail_slam.wav",
-          "from": 291,
-          "durationInFrames": 24,
+          "from": 146,
+          "durationInFrames": 12,
           "volume": 0.22
         }
       ],
       "overlays": [
         {
           "type": "stamp",
-          "atFrame": 291,
+          "atFrame": 146,
           "topPct": 21.0,
           "text": "उल्टा होता है ❌",
           "color": "#FF2A2A",
@@ -265,11 +265,11 @@
       ],
       "punchSteps": [
         {
-          "atFrame": 291,
+          "atFrame": 146,
           "scale": 1.1,
           "originX": "center",
           "originY": "42%",
-          "shakeFrames": 3,
+          "shakeFrames": 2,
           "shakePx": 12,
           "flashColor": "#FF2A2A"
         }
@@ -283,16 +283,16 @@
       "id": 7,
       "name": "Scene07",
       "clip": "leave-people-psycology/clips/07_enduring_makes_them_certain.mp4",
-      "startFrame": 1914,
-      "endFrame": 2189,
-      "durationFrames": 276,
+      "startFrame": 957,
+      "endFrame": 1094,
+      "durationFrames": 138,
       "startSec": 31.9,
       "endSec": 36.5,
       "sfx": [],
       "overlays": [],
       "punchSteps": [
         {
-          "atFrame": 218,
+          "atFrame": 109,
           "scale": 1.08,
           "originX": "center",
           "originY": "42%"
@@ -307,28 +307,28 @@
       "id": 8,
       "name": "Scene08",
       "clip": "leave-people-psycology/clips/08_past_time_never_returns.mp4",
-      "startFrame": 2190,
-      "endFrame": 2381,
-      "durationFrames": 192,
+      "startFrame": 1095,
+      "endFrame": 1190,
+      "durationFrames": 96,
       "startSec": 36.5,
       "endSec": 39.7,
       "sfx": [
         {
           "file": "whoosh.wav",
           "from": 0,
-          "durationInFrames": 16,
+          "durationInFrames": 8,
           "volume": 0.18
         },
         {
           "file": "sub_boom.wav",
           "from": 0,
-          "durationInFrames": 36,
+          "durationInFrames": 18,
           "volume": 0.22
         },
         {
           "file": "sand_clock.wav",
-          "from": 8,
-          "durationInFrames": 184,
+          "from": 4,
+          "durationInFrames": 92,
           "volume": 0.18
         }
       ],
@@ -349,18 +349,18 @@
       "id": 9,
       "name": "Scene09",
       "clip": "leave-people-psycology/clips/09_losing_tomorrow_for_past.mp4",
-      "startFrame": 2382,
-      "endFrame": 2634,
-      "durationFrames": 253,
+      "startFrame": 1191,
+      "endFrame": 1317,
+      "durationFrames": 127,
       "startSec": 39.7,
-      "endSec": 43.917,
+      "endSec": 43.933,
       "sfx": [],
       "overlays": [
         {
           "type": "split-labels",
-          "atFrame": 112,
+          "atFrame": 56,
           "topPct": 19.0,
-          "secondOffsetFrames": 45,
+          "secondOffsetFrames": 22,
           "fadeSecondTo": 0.45,
           "leftText": "अतीत ❌",
           "rightText": "आने वाला कल",
@@ -370,7 +370,7 @@
       ],
       "punchSteps": [
         {
-          "atFrame": 157,
+          "atFrame": 78,
           "scale": 1.1,
           "originX": "65%",
           "originY": "46%"
@@ -391,29 +391,29 @@
       "id": 10,
       "name": "Scene10",
       "clip": "leave-people-psycology/clips/10_fear_mistaken_for_love_loop.mp4",
-      "startFrame": 2635,
-      "endFrame": 2803,
-      "durationFrames": 169,
-      "startSec": 43.917,
+      "startFrame": 1318,
+      "endFrame": 1401,
+      "durationFrames": 84,
+      "startSec": 43.933,
       "endSec": 46.733,
       "sfx": [
         {
           "file": "whoosh.wav",
           "from": 0,
-          "durationInFrames": 16,
+          "durationInFrames": 8,
           "volume": 0.2
         },
         {
           "file": "tension_riser.wav",
           "from": 0,
-          "durationInFrames": 169,
+          "durationInFrames": 84,
           "volume": 0.22
         }
       ],
       "overlays": [],
       "punchSteps": [
         {
-          "atFrame": 95,
+          "atFrame": 48,
           "scale": 1.08,
           "originX": "center",
           "originY": "34%"
@@ -423,7 +423,7 @@
       "trimStart": 0.5,
       "trimEnd": 0.3,
       "crop": "veo",
-      "peakGlowEndFrames": 28
+      "peakGlowEndFrames": 14
     }
   ],
   "captions": [
@@ -434,7 +434,7 @@
       "startSec": 0.0,
       "endSec": 0.9,
       "startFrame": 0,
-      "endFrame": 54,
+      "endFrame": 27,
       "words": [
         {
           "word": "इसलिए",
@@ -442,7 +442,7 @@
           "startSec": 0.0,
           "endSec": 0.14,
           "startFrame": 0,
-          "endFrame": 8,
+          "endFrame": 4,
           "highlightColor": null
         },
         {
@@ -450,8 +450,8 @@
           "cleanWord": "आप",
           "startSec": 0.44,
           "endSec": 0.6,
-          "startFrame": 26,
-          "endFrame": 36,
+          "startFrame": 13,
+          "endFrame": 18,
           "highlightColor": null
         },
         {
@@ -459,8 +459,8 @@
           "cleanWord": "अपने",
           "startSec": 0.6,
           "endSec": 0.9,
-          "startFrame": 36,
-          "endFrame": 54,
+          "startFrame": 18,
+          "endFrame": 27,
           "highlightColor": null
         }
       ]
@@ -471,16 +471,16 @@
       "text": "पसंदीदा इंसान को",
       "startSec": 0.9,
       "endSec": 2.04,
-      "startFrame": 54,
-      "endFrame": 122,
+      "startFrame": 27,
+      "endFrame": 61,
       "words": [
         {
           "word": "पसंदीदा",
           "cleanWord": "पसंदीदा",
           "startSec": 0.9,
           "endSec": 1.5,
-          "startFrame": 54,
-          "endFrame": 90,
+          "startFrame": 27,
+          "endFrame": 45,
           "highlightColor": null
         },
         {
@@ -488,8 +488,8 @@
           "cleanWord": "इंसान",
           "startSec": 1.5,
           "endSec": 1.9,
-          "startFrame": 90,
-          "endFrame": 114,
+          "startFrame": 45,
+          "endFrame": 57,
           "highlightColor": null
         },
         {
@@ -497,8 +497,8 @@
           "cleanWord": "को",
           "startSec": 1.9,
           "endSec": 2.04,
-          "startFrame": 114,
-          "endFrame": 122,
+          "startFrame": 57,
+          "endFrame": 61,
           "highlightColor": null
         }
       ]
@@ -509,16 +509,16 @@
       "text": "छोड़ नहीं पाते।",
       "startSec": 2.04,
       "endSec": 3.0,
-      "startFrame": 122,
-      "endFrame": 180,
+      "startFrame": 61,
+      "endFrame": 90,
       "words": [
         {
           "word": "छोड़",
           "cleanWord": "छोड़",
           "startSec": 2.04,
           "endSec": 2.5,
-          "startFrame": 122,
-          "endFrame": 150,
+          "startFrame": 61,
+          "endFrame": 75,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -526,8 +526,8 @@
           "cleanWord": "नहीं",
           "startSec": 2.5,
           "endSec": 2.6,
-          "startFrame": 150,
-          "endFrame": 156,
+          "startFrame": 75,
+          "endFrame": 78,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -535,8 +535,8 @@
           "cleanWord": "पाते",
           "startSec": 2.6,
           "endSec": 3.0,
-          "startFrame": 156,
-          "endFrame": 180,
+          "startFrame": 78,
+          "endFrame": 90,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -547,16 +547,16 @@
       "text": "सब्सक्राइब कर लो,",
       "startSec": 3.0333,
       "endSec": 3.86,
-      "startFrame": 182,
-      "endFrame": 232,
+      "startFrame": 90,
+      "endFrame": 116,
       "words": [
         {
           "word": "सब्सक्राइब",
           "cleanWord": "सब्सक्राइब",
           "startSec": 3.0333,
           "endSec": 3.0633,
-          "startFrame": 182,
-          "endFrame": 184,
+          "startFrame": 91,
+          "endFrame": 92,
           "highlightColor": "#FFD700"
         },
         {
@@ -564,8 +564,8 @@
           "cleanWord": "कर",
           "startSec": 3.0,
           "endSec": 3.56,
-          "startFrame": 184,
-          "endFrame": 214,
+          "startFrame": 90,
+          "endFrame": 107,
           "highlightColor": null
         },
         {
@@ -573,8 +573,8 @@
           "cleanWord": "लो",
           "startSec": 3.56,
           "endSec": 3.86,
-          "startFrame": 214,
-          "endFrame": 232,
+          "startFrame": 107,
+          "endFrame": 116,
           "highlightColor": null
         }
       ]
@@ -585,16 +585,16 @@
       "text": "अभी बताता हूँ।",
       "startSec": 3.86,
       "endSec": 4.48,
-      "startFrame": 232,
-      "endFrame": 269,
+      "startFrame": 116,
+      "endFrame": 134,
       "words": [
         {
           "word": "अभी",
           "cleanWord": "अभी",
           "startSec": 3.86,
           "endSec": 4.12,
-          "startFrame": 232,
-          "endFrame": 247,
+          "startFrame": 116,
+          "endFrame": 124,
           "highlightColor": null
         },
         {
@@ -602,8 +602,8 @@
           "cleanWord": "बताता",
           "startSec": 4.12,
           "endSec": 4.36,
-          "startFrame": 247,
-          "endFrame": 262,
+          "startFrame": 124,
+          "endFrame": 131,
           "highlightColor": null
         },
         {
@@ -611,8 +611,8 @@
           "cleanWord": "हूँ",
           "startSec": 4.36,
           "endSec": 4.48,
-          "startFrame": 262,
-          "endFrame": 269,
+          "startFrame": 131,
+          "endFrame": 134,
           "highlightColor": null
         }
       ]
@@ -623,16 +623,16 @@
       "text": "आपको अंदर से",
       "startSec": 4.56,
       "endSec": 5.52,
-      "startFrame": 274,
-      "endFrame": 331,
+      "startFrame": 137,
+      "endFrame": 166,
       "words": [
         {
           "word": "आपको",
           "cleanWord": "आपको",
           "startSec": 4.56,
           "endSec": 4.7,
-          "startFrame": 274,
-          "endFrame": 282,
+          "startFrame": 137,
+          "endFrame": 141,
           "highlightColor": null
         },
         {
@@ -640,8 +640,8 @@
           "cleanWord": "अंदर",
           "startSec": 4.9,
           "endSec": 5.34,
-          "startFrame": 294,
-          "endFrame": 320,
+          "startFrame": 147,
+          "endFrame": 160,
           "highlightColor": null
         },
         {
@@ -649,8 +649,8 @@
           "cleanWord": "से",
           "startSec": 5.34,
           "endSec": 5.52,
-          "startFrame": 320,
-          "endFrame": 331,
+          "startFrame": 160,
+          "endFrame": 166,
           "highlightColor": null
         }
       ]
@@ -661,16 +661,16 @@
       "text": "पता है कि",
       "startSec": 5.52,
       "endSec": 6.02,
-      "startFrame": 331,
-      "endFrame": 361,
+      "startFrame": 166,
+      "endFrame": 181,
       "words": [
         {
           "word": "पता",
           "cleanWord": "पता",
           "startSec": 5.52,
           "endSec": 5.8,
-          "startFrame": 331,
-          "endFrame": 348,
+          "startFrame": 166,
+          "endFrame": 174,
           "highlightColor": null
         },
         {
@@ -678,8 +678,8 @@
           "cleanWord": "है",
           "startSec": 5.8,
           "endSec": 5.88,
-          "startFrame": 348,
-          "endFrame": 353,
+          "startFrame": 174,
+          "endFrame": 176,
           "highlightColor": null
         },
         {
@@ -687,8 +687,8 @@
           "cleanWord": "कि",
           "startSec": 5.88,
           "endSec": 6.02,
-          "startFrame": 353,
-          "endFrame": 361,
+          "startFrame": 176,
+          "endFrame": 181,
           "highlightColor": null
         }
       ]
@@ -699,16 +699,16 @@
       "text": "वो इंसान सही",
       "startSec": 6.02,
       "endSec": 6.96,
-      "startFrame": 361,
-      "endFrame": 418,
+      "startFrame": 181,
+      "endFrame": 209,
       "words": [
         {
           "word": "वो",
           "cleanWord": "वो",
           "startSec": 6.02,
           "endSec": 6.16,
-          "startFrame": 361,
-          "endFrame": 370,
+          "startFrame": 181,
+          "endFrame": 185,
           "highlightColor": null
         },
         {
@@ -716,8 +716,8 @@
           "cleanWord": "इंसान",
           "startSec": 6.16,
           "endSec": 6.56,
-          "startFrame": 370,
-          "endFrame": 394,
+          "startFrame": 185,
+          "endFrame": 197,
           "highlightColor": null
         },
         {
@@ -725,8 +725,8 @@
           "cleanWord": "सही",
           "startSec": 6.56,
           "endSec": 6.96,
-          "startFrame": 394,
-          "endFrame": 418,
+          "startFrame": 197,
+          "endFrame": 209,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -737,16 +737,16 @@
       "text": "नहीं है,",
       "startSec": 6.96,
       "endSec": 7.44,
-      "startFrame": 418,
-      "endFrame": 446,
+      "startFrame": 209,
+      "endFrame": 223,
       "words": [
         {
           "word": "नहीं",
           "cleanWord": "नहीं",
           "startSec": 6.96,
           "endSec": 7.14,
-          "startFrame": 418,
-          "endFrame": 428,
+          "startFrame": 209,
+          "endFrame": 214,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -754,8 +754,8 @@
           "cleanWord": "है",
           "startSec": 7.14,
           "endSec": 7.44,
-          "startFrame": 428,
-          "endFrame": 446,
+          "startFrame": 214,
+          "endFrame": 223,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -766,16 +766,16 @@
       "text": "कद्र नहीं करता,",
       "startSec": 7.44,
       "endSec": 8.34,
-      "startFrame": 446,
-      "endFrame": 500,
+      "startFrame": 223,
+      "endFrame": 250,
       "words": [
         {
           "word": "कद्र",
           "cleanWord": "कद्र",
           "startSec": 7.44,
           "endSec": 7.8,
-          "startFrame": 446,
-          "endFrame": 468,
+          "startFrame": 223,
+          "endFrame": 234,
           "highlightColor": null
         },
         {
@@ -783,8 +783,8 @@
           "cleanWord": "नहीं",
           "startSec": 7.8,
           "endSec": 7.94,
-          "startFrame": 468,
-          "endFrame": 476,
+          "startFrame": 234,
+          "endFrame": 238,
           "highlightColor": null
         },
         {
@@ -792,8 +792,8 @@
           "cleanWord": "करता",
           "startSec": 7.94,
           "endSec": 8.34,
-          "startFrame": 476,
-          "endFrame": 500,
+          "startFrame": 238,
+          "endFrame": 250,
           "highlightColor": null
         }
       ]
@@ -804,16 +804,16 @@
       "text": "फिर भी आप",
       "startSec": 8.34,
       "endSec": 8.88,
-      "startFrame": 500,
-      "endFrame": 533,
+      "startFrame": 250,
+      "endFrame": 266,
       "words": [
         {
           "word": "फिर",
           "cleanWord": "फिर",
           "startSec": 8.34,
           "endSec": 8.58,
-          "startFrame": 500,
-          "endFrame": 515,
+          "startFrame": 250,
+          "endFrame": 257,
           "highlightColor": null
         },
         {
@@ -821,8 +821,8 @@
           "cleanWord": "भी",
           "startSec": 8.58,
           "endSec": 8.76,
-          "startFrame": 515,
-          "endFrame": 526,
+          "startFrame": 257,
+          "endFrame": 263,
           "highlightColor": null
         },
         {
@@ -830,8 +830,8 @@
           "cleanWord": "आप",
           "startSec": 8.76,
           "endSec": 8.88,
-          "startFrame": 526,
-          "endFrame": 533,
+          "startFrame": 263,
+          "endFrame": 266,
           "highlightColor": null
         }
       ]
@@ -842,16 +842,16 @@
       "text": "वहीं अटके हैं।",
       "startSec": 8.88,
       "endSec": 9.715,
-      "startFrame": 533,
-      "endFrame": 583,
+      "startFrame": 266,
+      "endFrame": 292,
       "words": [
         {
           "word": "वहीं",
           "cleanWord": "वहीं",
           "startSec": 8.88,
           "endSec": 9.28,
-          "startFrame": 533,
-          "endFrame": 557,
+          "startFrame": 266,
+          "endFrame": 278,
           "highlightColor": null
         },
         {
@@ -859,8 +859,8 @@
           "cleanWord": "अटके",
           "startSec": 9.28,
           "endSec": 9.66,
-          "startFrame": 557,
-          "endFrame": 580,
+          "startFrame": 278,
+          "endFrame": 290,
           "highlightColor": null
         },
         {
@@ -868,8 +868,8 @@
           "cleanWord": "हैं",
           "startSec": 9.685,
           "endSec": 9.715,
-          "startFrame": 581,
-          "endFrame": 583,
+          "startFrame": 291,
+          "endFrame": 292,
           "highlightColor": null
         }
       ]
@@ -880,16 +880,16 @@
       "text": "पर सबसे बड़ा",
       "startSec": 9.66,
       "endSec": 10.5,
-      "startFrame": 580,
-      "endFrame": 630,
+      "startFrame": 290,
+      "endFrame": 315,
       "words": [
         {
           "word": "पर",
           "cleanWord": "पर",
           "startSec": 9.66,
           "endSec": 9.86,
-          "startFrame": 580,
-          "endFrame": 592,
+          "startFrame": 290,
+          "endFrame": 296,
           "highlightColor": null
         },
         {
@@ -897,8 +897,8 @@
           "cleanWord": "सबसे",
           "startSec": 9.86,
           "endSec": 10.12,
-          "startFrame": 592,
-          "endFrame": 607,
+          "startFrame": 296,
+          "endFrame": 304,
           "highlightColor": "#FFD700"
         },
         {
@@ -906,8 +906,8 @@
           "cleanWord": "बड़ा",
           "startSec": 10.28,
           "endSec": 10.5,
-          "startFrame": 617,
-          "endFrame": 630,
+          "startFrame": 308,
+          "endFrame": 315,
           "highlightColor": "#FFD700"
         }
       ]
@@ -918,16 +918,16 @@
       "text": "सच सुनोगे?",
       "startSec": 10.5,
       "endSec": 11.16,
-      "startFrame": 630,
-      "endFrame": 670,
+      "startFrame": 315,
+      "endFrame": 335,
       "words": [
         {
           "word": "सच",
           "cleanWord": "सच",
           "startSec": 10.5,
           "endSec": 10.72,
-          "startFrame": 630,
-          "endFrame": 643,
+          "startFrame": 315,
+          "endFrame": 322,
           "highlightColor": "#FFD700"
         },
         {
@@ -935,8 +935,8 @@
           "cleanWord": "सुनोगे",
           "startSec": 10.72,
           "endSec": 11.16,
-          "startFrame": 643,
-          "endFrame": 670,
+          "startFrame": 322,
+          "endFrame": 335,
           "highlightColor": null
         }
       ]
@@ -947,16 +947,16 @@
       "text": "ये प्यार नहीं",
       "startSec": 11.16,
       "endSec": 12.04,
-      "startFrame": 670,
-      "endFrame": 722,
+      "startFrame": 335,
+      "endFrame": 361,
       "words": [
         {
           "word": "ये",
           "cleanWord": "ये",
           "startSec": 11.16,
           "endSec": 11.36,
-          "startFrame": 670,
-          "endFrame": 682,
+          "startFrame": 335,
+          "endFrame": 341,
           "highlightColor": null
         },
         {
@@ -964,8 +964,8 @@
           "cleanWord": "प्यार",
           "startSec": 11.5,
           "endSec": 11.82,
-          "startFrame": 690,
-          "endFrame": 709,
+          "startFrame": 345,
+          "endFrame": 355,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -973,8 +973,8 @@
           "cleanWord": "नहीं",
           "startSec": 11.82,
           "endSec": 12.04,
-          "startFrame": 709,
-          "endFrame": 722,
+          "startFrame": 355,
+          "endFrame": 361,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -985,16 +985,16 @@
       "text": "है।",
       "startSec": 12.04,
       "endSec": 12.38,
-      "startFrame": 722,
-      "endFrame": 743,
+      "startFrame": 361,
+      "endFrame": 371,
       "words": [
         {
           "word": "है।",
           "cleanWord": "है",
           "startSec": 12.04,
           "endSec": 12.38,
-          "startFrame": 722,
-          "endFrame": 743,
+          "startFrame": 361,
+          "endFrame": 371,
           "highlightColor": null
         }
       ]
@@ -1005,16 +1005,16 @@
       "text": "साइकोलॉजी में इसे",
       "startSec": 12.52,
       "endSec": 13.46,
-      "startFrame": 751,
-      "endFrame": 808,
+      "startFrame": 376,
+      "endFrame": 404,
       "words": [
         {
           "word": "साइकोलॉजी",
           "cleanWord": "साइकोलॉजी",
           "startSec": 12.52,
           "endSec": 13.02,
-          "startFrame": 751,
-          "endFrame": 781,
+          "startFrame": 376,
+          "endFrame": 391,
           "highlightColor": null
         },
         {
@@ -1022,8 +1022,8 @@
           "cleanWord": "में",
           "startSec": 13.02,
           "endSec": 13.2,
-          "startFrame": 781,
-          "endFrame": 792,
+          "startFrame": 391,
+          "endFrame": 396,
           "highlightColor": null
         },
         {
@@ -1031,8 +1031,8 @@
           "cleanWord": "इसे",
           "startSec": 13.2,
           "endSec": 13.46,
-          "startFrame": 792,
-          "endFrame": 808,
+          "startFrame": 396,
+          "endFrame": 404,
           "highlightColor": null
         }
       ]
@@ -1043,16 +1043,16 @@
       "text": "संक कॉस्ट फैलेसी",
       "startSec": 13.46,
       "endSec": 14.68,
-      "startFrame": 808,
-      "endFrame": 881,
+      "startFrame": 404,
+      "endFrame": 440,
       "words": [
         {
           "word": "संक",
           "cleanWord": "संक",
           "startSec": 13.46,
           "endSec": 13.94,
-          "startFrame": 808,
-          "endFrame": 836,
+          "startFrame": 404,
+          "endFrame": 418,
           "highlightColor": "#FFD700"
         },
         {
@@ -1060,8 +1060,8 @@
           "cleanWord": "कॉस्ट",
           "startSec": 13.94,
           "endSec": 14.24,
-          "startFrame": 836,
-          "endFrame": 854,
+          "startFrame": 418,
+          "endFrame": 427,
           "highlightColor": "#FFD700"
         },
         {
@@ -1069,8 +1069,8 @@
           "cleanWord": "फैलेसी",
           "startSec": 14.24,
           "endSec": 14.68,
-          "startFrame": 854,
-          "endFrame": 881,
+          "startFrame": 427,
+          "endFrame": 440,
           "highlightColor": "#FFD700"
         }
       ]
@@ -1081,16 +1081,16 @@
       "text": "कहते हैं।",
       "startSec": 14.705,
       "endSec": 15.04,
-      "startFrame": 882,
-      "endFrame": 902,
+      "startFrame": 440,
+      "endFrame": 451,
       "words": [
         {
           "word": "कहते",
           "cleanWord": "कहते",
           "startSec": 14.705,
           "endSec": 14.735,
-          "startFrame": 882,
-          "endFrame": 884,
+          "startFrame": 441,
+          "endFrame": 442,
           "highlightColor": null
         },
         {
@@ -1098,8 +1098,8 @@
           "cleanWord": "हैं",
           "startSec": 14.68,
           "endSec": 15.04,
-          "startFrame": 884,
-          "endFrame": 902,
+          "startFrame": 440,
+          "endFrame": 451,
           "highlightColor": null
         }
       ]
@@ -1110,16 +1110,16 @@
       "text": "जब आप किसी",
       "startSec": 15.1,
       "endSec": 15.68,
-      "startFrame": 906,
-      "endFrame": 941,
+      "startFrame": 453,
+      "endFrame": 470,
       "words": [
         {
           "word": "जब",
           "cleanWord": "जब",
           "startSec": 15.1,
           "endSec": 15.28,
-          "startFrame": 906,
-          "endFrame": 917,
+          "startFrame": 453,
+          "endFrame": 458,
           "highlightColor": null
         },
         {
@@ -1127,8 +1127,8 @@
           "cleanWord": "आप",
           "startSec": 15.28,
           "endSec": 15.36,
-          "startFrame": 917,
-          "endFrame": 922,
+          "startFrame": 458,
+          "endFrame": 461,
           "highlightColor": null
         },
         {
@@ -1136,8 +1136,8 @@
           "cleanWord": "किसी",
           "startSec": 15.36,
           "endSec": 15.68,
-          "startFrame": 922,
-          "endFrame": 941,
+          "startFrame": 461,
+          "endFrame": 470,
           "highlightColor": null
         }
       ]
@@ -1148,16 +1148,16 @@
       "text": "पर अपने साल",
       "startSec": 15.68,
       "endSec": 16.54,
-      "startFrame": 941,
-      "endFrame": 992,
+      "startFrame": 470,
+      "endFrame": 496,
       "words": [
         {
           "word": "पर",
           "cleanWord": "पर",
           "startSec": 15.68,
           "endSec": 15.82,
-          "startFrame": 941,
-          "endFrame": 949,
+          "startFrame": 470,
+          "endFrame": 475,
           "highlightColor": null
         },
         {
@@ -1165,8 +1165,8 @@
           "cleanWord": "अपने",
           "startSec": 15.82,
           "endSec": 16.08,
-          "startFrame": 949,
-          "endFrame": 965,
+          "startFrame": 475,
+          "endFrame": 482,
           "highlightColor": null
         },
         {
@@ -1174,8 +1174,8 @@
           "cleanWord": "साल",
           "startSec": 16.08,
           "endSec": 16.54,
-          "startFrame": 965,
-          "endFrame": 992,
+          "startFrame": 482,
+          "endFrame": 496,
           "highlightColor": "#FFD700"
         }
       ]
@@ -1186,16 +1186,16 @@
       "text": "और इमोशंस लगा",
       "startSec": 16.54,
       "endSec": 17.46,
-      "startFrame": 992,
-      "endFrame": 1048,
+      "startFrame": 496,
+      "endFrame": 524,
       "words": [
         {
           "word": "और",
           "cleanWord": "और",
           "startSec": 16.54,
           "endSec": 16.72,
-          "startFrame": 992,
-          "endFrame": 1003,
+          "startFrame": 496,
+          "endFrame": 502,
           "highlightColor": "#FFD700"
         },
         {
@@ -1203,8 +1203,8 @@
           "cleanWord": "इमोशंस",
           "startSec": 16.72,
           "endSec": 17.2,
-          "startFrame": 1003,
-          "endFrame": 1032,
+          "startFrame": 502,
+          "endFrame": 516,
           "highlightColor": "#FFD700"
         },
         {
@@ -1212,8 +1212,8 @@
           "cleanWord": "लगा",
           "startSec": 17.2,
           "endSec": 17.46,
-          "startFrame": 1032,
-          "endFrame": 1048,
+          "startFrame": 516,
+          "endFrame": 524,
           "highlightColor": null
         }
       ]
@@ -1224,16 +1224,16 @@
       "text": "देते हैं,",
       "startSec": 17.46,
       "endSec": 17.92,
-      "startFrame": 1048,
-      "endFrame": 1075,
+      "startFrame": 524,
+      "endFrame": 538,
       "words": [
         {
           "word": "देते",
           "cleanWord": "देते",
           "startSec": 17.46,
           "endSec": 17.8,
-          "startFrame": 1048,
-          "endFrame": 1068,
+          "startFrame": 524,
+          "endFrame": 534,
           "highlightColor": null
         },
         {
@@ -1241,8 +1241,8 @@
           "cleanWord": "हैं",
           "startSec": 17.8,
           "endSec": 17.92,
-          "startFrame": 1068,
-          "endFrame": 1075,
+          "startFrame": 534,
+          "endFrame": 538,
           "highlightColor": null
         }
       ]
@@ -1253,16 +1253,16 @@
       "text": "तो दिमाग को",
       "startSec": 17.95,
       "endSec": 18.55,
-      "startFrame": 1077,
-      "endFrame": 1113,
+      "startFrame": 538,
+      "endFrame": 556,
       "words": [
         {
           "word": "तो",
           "cleanWord": "तो",
           "startSec": 17.95,
           "endSec": 18.03,
-          "startFrame": 1077,
-          "endFrame": 1082,
+          "startFrame": 538,
+          "endFrame": 541,
           "highlightColor": null
         },
         {
@@ -1270,8 +1270,8 @@
           "cleanWord": "दिमाग",
           "startSec": 18.03,
           "endSec": 18.45,
-          "startFrame": 1082,
-          "endFrame": 1107,
+          "startFrame": 541,
+          "endFrame": 554,
           "highlightColor": null
         },
         {
@@ -1279,8 +1279,8 @@
           "cleanWord": "को",
           "startSec": 18.45,
           "endSec": 18.55,
-          "startFrame": 1107,
-          "endFrame": 1113,
+          "startFrame": 554,
+          "endFrame": 556,
           "highlightColor": null
         }
       ]
@@ -1291,16 +1291,16 @@
       "text": "लगता है कि",
       "startSec": 18.55,
       "endSec": 19.07,
-      "startFrame": 1113,
-      "endFrame": 1144,
+      "startFrame": 556,
+      "endFrame": 572,
       "words": [
         {
           "word": "लगता",
           "cleanWord": "लगता",
           "startSec": 18.55,
           "endSec": 18.89,
-          "startFrame": 1113,
-          "endFrame": 1133,
+          "startFrame": 556,
+          "endFrame": 567,
           "highlightColor": null
         },
         {
@@ -1308,8 +1308,8 @@
           "cleanWord": "है",
           "startSec": 18.89,
           "endSec": 18.97,
-          "startFrame": 1133,
-          "endFrame": 1138,
+          "startFrame": 567,
+          "endFrame": 569,
           "highlightColor": null
         },
         {
@@ -1317,8 +1317,8 @@
           "cleanWord": "कि",
           "startSec": 18.97,
           "endSec": 19.07,
-          "startFrame": 1138,
-          "endFrame": 1144,
+          "startFrame": 569,
+          "endFrame": 572,
           "highlightColor": null
         }
       ]
@@ -1329,16 +1329,16 @@
       "text": "अब छोड़ा तो",
       "startSec": 19.07,
       "endSec": 19.79,
-      "startFrame": 1144,
-      "endFrame": 1187,
+      "startFrame": 572,
+      "endFrame": 594,
       "words": [
         {
           "word": "अब",
           "cleanWord": "अब",
           "startSec": 19.07,
           "endSec": 19.21,
-          "startFrame": 1144,
-          "endFrame": 1153,
+          "startFrame": 572,
+          "endFrame": 576,
           "highlightColor": null
         },
         {
@@ -1346,8 +1346,8 @@
           "cleanWord": "छोड़ा",
           "startSec": 19.21,
           "endSec": 19.63,
-          "startFrame": 1153,
-          "endFrame": 1178,
+          "startFrame": 576,
+          "endFrame": 589,
           "highlightColor": null
         },
         {
@@ -1355,8 +1355,8 @@
           "cleanWord": "तो",
           "startSec": 19.63,
           "endSec": 19.79,
-          "startFrame": 1178,
-          "endFrame": 1187,
+          "startFrame": 589,
+          "endFrame": 594,
           "highlightColor": null
         }
       ]
@@ -1367,16 +1367,16 @@
       "text": "सब बर्बाद हो",
       "startSec": 19.79,
       "endSec": 20.67,
-      "startFrame": 1187,
-      "endFrame": 1240,
+      "startFrame": 594,
+      "endFrame": 620,
       "words": [
         {
           "word": "सब",
           "cleanWord": "सब",
           "startSec": 19.79,
           "endSec": 20.17,
-          "startFrame": 1187,
-          "endFrame": 1210,
+          "startFrame": 594,
+          "endFrame": 605,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1384,8 +1384,8 @@
           "cleanWord": "बर्बाद",
           "startSec": 20.17,
           "endSec": 20.57,
-          "startFrame": 1210,
-          "endFrame": 1234,
+          "startFrame": 605,
+          "endFrame": 617,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1393,8 +1393,8 @@
           "cleanWord": "हो",
           "startSec": 20.57,
           "endSec": 20.67,
-          "startFrame": 1234,
-          "endFrame": 1240,
+          "startFrame": 617,
+          "endFrame": 620,
           "highlightColor": null
         }
       ]
@@ -1405,16 +1405,16 @@
       "text": "जाएगा।",
       "startSec": 20.93,
       "endSec": 21.01,
-      "startFrame": 1256,
-      "endFrame": 1261,
+      "startFrame": 628,
+      "endFrame": 630,
       "words": [
         {
           "word": "जाएगा।",
           "cleanWord": "जाएगा",
           "startSec": 20.93,
           "endSec": 21.01,
-          "startFrame": 1256,
-          "endFrame": 1261,
+          "startFrame": 628,
+          "endFrame": 630,
           "highlightColor": null
         }
       ]
@@ -1425,16 +1425,16 @@
       "text": "बिल्कुल वैसे ही,",
       "startSec": 21.01,
       "endSec": 21.87,
-      "startFrame": 1261,
-      "endFrame": 1312,
+      "startFrame": 630,
+      "endFrame": 656,
       "words": [
         {
           "word": "बिल्कुल",
           "cleanWord": "बिल्कुल",
           "startSec": 21.01,
           "endSec": 21.35,
-          "startFrame": 1261,
-          "endFrame": 1281,
+          "startFrame": 630,
+          "endFrame": 640,
           "highlightColor": null
         },
         {
@@ -1442,8 +1442,8 @@
           "cleanWord": "वैसे",
           "startSec": 21.35,
           "endSec": 21.73,
-          "startFrame": 1281,
-          "endFrame": 1304,
+          "startFrame": 640,
+          "endFrame": 652,
           "highlightColor": null
         },
         {
@@ -1451,8 +1451,8 @@
           "cleanWord": "ही",
           "startSec": 21.73,
           "endSec": 21.87,
-          "startFrame": 1304,
-          "endFrame": 1312,
+          "startFrame": 652,
+          "endFrame": 656,
           "highlightColor": null
         }
       ]
@@ -1463,16 +1463,16 @@
       "text": "जैसे खराब फिल्म",
       "startSec": 21.87,
       "endSec": 22.705,
-      "startFrame": 1312,
-      "endFrame": 1362,
+      "startFrame": 656,
+      "endFrame": 681,
       "words": [
         {
           "word": "जैसे",
           "cleanWord": "जैसे",
           "startSec": 21.87,
           "endSec": 22.23,
-          "startFrame": 1312,
-          "endFrame": 1334,
+          "startFrame": 656,
+          "endFrame": 667,
           "highlightColor": null
         },
         {
@@ -1480,8 +1480,8 @@
           "cleanWord": "खराब",
           "startSec": 22.23,
           "endSec": 22.65,
-          "startFrame": 1334,
-          "endFrame": 1359,
+          "startFrame": 667,
+          "endFrame": 680,
           "highlightColor": null
         },
         {
@@ -1489,8 +1489,8 @@
           "cleanWord": "फिल्म",
           "startSec": 22.675,
           "endSec": 22.705,
-          "startFrame": 1360,
-          "endFrame": 1362,
+          "startFrame": 680,
+          "endFrame": 681,
           "highlightColor": null
         }
       ]
@@ -1501,16 +1501,16 @@
       "text": "में टिकट के",
       "startSec": 22.65,
       "endSec": 23.45,
-      "startFrame": 1359,
-      "endFrame": 1407,
+      "startFrame": 680,
+      "endFrame": 704,
       "words": [
         {
           "word": "में",
           "cleanWord": "में",
           "startSec": 22.65,
           "endSec": 23.35,
-          "startFrame": 1359,
-          "endFrame": 1401,
+          "startFrame": 680,
+          "endFrame": 700,
           "highlightColor": null
         },
         {
@@ -1518,8 +1518,8 @@
           "cleanWord": "टिकट",
           "startSec": 23.375,
           "endSec": 23.405,
-          "startFrame": 1402,
-          "endFrame": 1404,
+          "startFrame": 701,
+          "endFrame": 702,
           "highlightColor": null
         },
         {
@@ -1527,8 +1527,8 @@
           "cleanWord": "के",
           "startSec": 23.35,
           "endSec": 23.45,
-          "startFrame": 1404,
-          "endFrame": 1407,
+          "startFrame": 700,
+          "endFrame": 704,
           "highlightColor": null
         }
       ]
@@ -1539,16 +1539,16 @@
       "text": "पैसे वसूलने के",
       "startSec": 23.45,
       "endSec": 24.33,
-      "startFrame": 1407,
-      "endFrame": 1460,
+      "startFrame": 704,
+      "endFrame": 730,
       "words": [
         {
           "word": "पैसे",
           "cleanWord": "पैसे",
           "startSec": 23.45,
           "endSec": 23.79,
-          "startFrame": 1407,
-          "endFrame": 1427,
+          "startFrame": 704,
+          "endFrame": 714,
           "highlightColor": null
         },
         {
@@ -1556,8 +1556,8 @@
           "cleanWord": "वसूलने",
           "startSec": 23.79,
           "endSec": 24.25,
-          "startFrame": 1427,
-          "endFrame": 1455,
+          "startFrame": 714,
+          "endFrame": 728,
           "highlightColor": null
         },
         {
@@ -1565,8 +1565,8 @@
           "cleanWord": "के",
           "startSec": 24.25,
           "endSec": 24.33,
-          "startFrame": 1455,
-          "endFrame": 1460,
+          "startFrame": 728,
+          "endFrame": 730,
           "highlightColor": null
         }
       ]
@@ -1577,16 +1577,16 @@
       "text": "लिए हम पूरा",
       "startSec": 24.33,
       "endSec": 25.07,
-      "startFrame": 1460,
-      "endFrame": 1504,
+      "startFrame": 730,
+      "endFrame": 752,
       "words": [
         {
           "word": "लिए",
           "cleanWord": "लिए",
           "startSec": 24.33,
           "endSec": 24.49,
-          "startFrame": 1460,
-          "endFrame": 1469,
+          "startFrame": 730,
+          "endFrame": 735,
           "highlightColor": null
         },
         {
@@ -1594,8 +1594,8 @@
           "cleanWord": "हम",
           "startSec": 24.49,
           "endSec": 24.67,
-          "startFrame": 1469,
-          "endFrame": 1480,
+          "startFrame": 735,
+          "endFrame": 740,
           "highlightColor": null
         },
         {
@@ -1603,8 +1603,8 @@
           "cleanWord": "पूरा",
           "startSec": 24.67,
           "endSec": 25.07,
-          "startFrame": 1480,
-          "endFrame": 1504,
+          "startFrame": 740,
+          "endFrame": 752,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -1615,16 +1615,16 @@
       "text": "वक्त बर्बाद कर",
       "startSec": 25.07,
       "endSec": 25.95,
-      "startFrame": 1504,
-      "endFrame": 1557,
+      "startFrame": 752,
+      "endFrame": 778,
       "words": [
         {
           "word": "वक्त",
           "cleanWord": "वक्त",
           "startSec": 25.07,
           "endSec": 25.41,
-          "startFrame": 1504,
-          "endFrame": 1525,
+          "startFrame": 752,
+          "endFrame": 762,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1632,8 +1632,8 @@
           "cleanWord": "बर्बाद",
           "startSec": 25.41,
           "endSec": 25.85,
-          "startFrame": 1525,
-          "endFrame": 1551,
+          "startFrame": 762,
+          "endFrame": 776,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1641,8 +1641,8 @@
           "cleanWord": "कर",
           "startSec": 25.85,
           "endSec": 25.95,
-          "startFrame": 1551,
-          "endFrame": 1557,
+          "startFrame": 776,
+          "endFrame": 778,
           "highlightColor": null
         }
       ]
@@ -1653,16 +1653,16 @@
       "text": "देते हैं।",
       "startSec": 25.95,
       "endSec": 26.35,
-      "startFrame": 1557,
-      "endFrame": 1581,
+      "startFrame": 778,
+      "endFrame": 790,
       "words": [
         {
           "word": "देते",
           "cleanWord": "देते",
           "startSec": 25.95,
           "endSec": 26.15,
-          "startFrame": 1557,
-          "endFrame": 1569,
+          "startFrame": 778,
+          "endFrame": 784,
           "highlightColor": null
         },
         {
@@ -1670,8 +1670,8 @@
           "cleanWord": "हैं",
           "startSec": 26.15,
           "endSec": 26.35,
-          "startFrame": 1569,
-          "endFrame": 1581,
+          "startFrame": 784,
+          "endFrame": 790,
           "highlightColor": null
         }
       ]
@@ -1682,16 +1682,16 @@
       "text": "लेकिन असली झटका",
       "startSec": 26.35,
       "endSec": 27.47,
-      "startFrame": 1581,
-      "endFrame": 1648,
+      "startFrame": 790,
+      "endFrame": 824,
       "words": [
         {
           "word": "लेकिन",
           "cleanWord": "लेकिन",
           "startSec": 26.35,
           "endSec": 26.63,
-          "startFrame": 1581,
-          "endFrame": 1598,
+          "startFrame": 790,
+          "endFrame": 799,
           "highlightColor": null
         },
         {
@@ -1699,8 +1699,8 @@
           "cleanWord": "असली",
           "startSec": 26.63,
           "endSec": 27.07,
-          "startFrame": 1598,
-          "endFrame": 1624,
+          "startFrame": 799,
+          "endFrame": 812,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1708,8 +1708,8 @@
           "cleanWord": "झटका",
           "startSec": 27.31,
           "endSec": 27.47,
-          "startFrame": 1639,
-          "endFrame": 1648,
+          "startFrame": 819,
+          "endFrame": 824,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -1720,16 +1720,16 @@
       "text": "अब है।",
       "startSec": 27.6,
       "endSec": 27.96,
-      "startFrame": 1656,
-      "endFrame": 1678,
+      "startFrame": 828,
+      "endFrame": 839,
       "words": [
         {
           "word": "अब",
           "cleanWord": "अब",
           "startSec": 27.6,
           "endSec": 27.78,
-          "startFrame": 1656,
-          "endFrame": 1667,
+          "startFrame": 828,
+          "endFrame": 833,
           "highlightColor": null
         },
         {
@@ -1737,8 +1737,8 @@
           "cleanWord": "है",
           "startSec": 27.78,
           "endSec": 27.96,
-          "startFrame": 1667,
-          "endFrame": 1678,
+          "startFrame": 833,
+          "endFrame": 839,
           "highlightColor": null
         }
       ]
@@ -1749,16 +1749,16 @@
       "text": "आपको लगता है",
       "startSec": 28.08,
       "endSec": 28.74,
-      "startFrame": 1685,
-      "endFrame": 1724,
+      "startFrame": 842,
+      "endFrame": 862,
       "words": [
         {
           "word": "आपको",
           "cleanWord": "आपको",
           "startSec": 28.08,
           "endSec": 28.22,
-          "startFrame": 1685,
-          "endFrame": 1693,
+          "startFrame": 842,
+          "endFrame": 847,
           "highlightColor": null
         },
         {
@@ -1766,8 +1766,8 @@
           "cleanWord": "लगता",
           "startSec": 28.38,
           "endSec": 28.7,
-          "startFrame": 1703,
-          "endFrame": 1722,
+          "startFrame": 851,
+          "endFrame": 861,
           "highlightColor": null
         },
         {
@@ -1775,8 +1775,8 @@
           "cleanWord": "है",
           "startSec": 28.7,
           "endSec": 28.74,
-          "startFrame": 1722,
-          "endFrame": 1724,
+          "startFrame": 861,
+          "endFrame": 862,
           "highlightColor": null
         }
       ]
@@ -1787,16 +1787,16 @@
       "text": "थोड़ा और रुकने",
       "startSec": 28.84,
       "endSec": 29.72,
-      "startFrame": 1730,
-      "endFrame": 1783,
+      "startFrame": 865,
+      "endFrame": 892,
       "words": [
         {
           "word": "थोड़ा",
           "cleanWord": "थोड़ा",
           "startSec": 28.84,
           "endSec": 29.0,
-          "startFrame": 1730,
-          "endFrame": 1740,
+          "startFrame": 865,
+          "endFrame": 870,
           "highlightColor": null
         },
         {
@@ -1804,8 +1804,8 @@
           "cleanWord": "और",
           "startSec": 29.0,
           "endSec": 29.32,
-          "startFrame": 1740,
-          "endFrame": 1759,
+          "startFrame": 870,
+          "endFrame": 880,
           "highlightColor": null
         },
         {
@@ -1813,8 +1813,8 @@
           "cleanWord": "रुकने",
           "startSec": 29.32,
           "endSec": 29.72,
-          "startFrame": 1759,
-          "endFrame": 1783,
+          "startFrame": 880,
+          "endFrame": 892,
           "highlightColor": null
         }
       ]
@@ -1825,16 +1825,16 @@
       "text": "से वो आपकी",
       "startSec": 29.72,
       "endSec": 30.1,
-      "startFrame": 1783,
-      "endFrame": 1806,
+      "startFrame": 892,
+      "endFrame": 903,
       "words": [
         {
           "word": "से",
           "cleanWord": "से",
           "startSec": 29.72,
           "endSec": 29.84,
-          "startFrame": 1783,
-          "endFrame": 1790,
+          "startFrame": 892,
+          "endFrame": 895,
           "highlightColor": null
         },
         {
@@ -1842,8 +1842,8 @@
           "cleanWord": "वो",
           "startSec": 29.84,
           "endSec": 29.98,
-          "startFrame": 1790,
-          "endFrame": 1799,
+          "startFrame": 895,
+          "endFrame": 899,
           "highlightColor": null
         },
         {
@@ -1851,8 +1851,8 @@
           "cleanWord": "आपकी",
           "startSec": 29.98,
           "endSec": 30.1,
-          "startFrame": 1799,
-          "endFrame": 1806,
+          "startFrame": 899,
+          "endFrame": 903,
           "highlightColor": null
         }
       ]
@@ -1863,16 +1863,16 @@
       "text": "कीमत समझेगा?",
       "startSec": 30.24,
       "endSec": 31.12,
-      "startFrame": 1814,
-      "endFrame": 1867,
+      "startFrame": 907,
+      "endFrame": 934,
       "words": [
         {
           "word": "कीमत",
           "cleanWord": "कीमत",
           "startSec": 30.24,
           "endSec": 30.58,
-          "startFrame": 1814,
-          "endFrame": 1835,
+          "startFrame": 907,
+          "endFrame": 917,
           "highlightColor": null
         },
         {
@@ -1880,8 +1880,8 @@
           "cleanWord": "समझेगा",
           "startSec": 31.0,
           "endSec": 31.12,
-          "startFrame": 1860,
-          "endFrame": 1867,
+          "startFrame": 930,
+          "endFrame": 934,
           "highlightColor": null
         }
       ]
@@ -1892,16 +1892,16 @@
       "text": "उल्टा होता है।",
       "startSec": 31.2,
       "endSec": 31.955,
-      "startFrame": 1872,
-      "endFrame": 1917,
+      "startFrame": 936,
+      "endFrame": 959,
       "words": [
         {
           "word": "उल्टा",
           "cleanWord": "उल्टा",
           "startSec": 31.2,
           "endSec": 31.52,
-          "startFrame": 1872,
-          "endFrame": 1891,
+          "startFrame": 936,
+          "endFrame": 946,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1909,8 +1909,8 @@
           "cleanWord": "होता",
           "startSec": 31.52,
           "endSec": 31.9,
-          "startFrame": 1891,
-          "endFrame": 1914,
+          "startFrame": 946,
+          "endFrame": 957,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -1918,8 +1918,8 @@
           "cleanWord": "है",
           "startSec": 31.925,
           "endSec": 31.955,
-          "startFrame": 1916,
-          "endFrame": 1917,
+          "startFrame": 958,
+          "endFrame": 959,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -1930,16 +1930,16 @@
       "text": "आप जितना ज़्यादा",
       "startSec": 31.9,
       "endSec": 33.16,
-      "startFrame": 1914,
-      "endFrame": 1990,
+      "startFrame": 957,
+      "endFrame": 995,
       "words": [
         {
           "word": "आप",
           "cleanWord": "आप",
           "startSec": 31.9,
           "endSec": 32.12,
-          "startFrame": 1914,
-          "endFrame": 1927,
+          "startFrame": 957,
+          "endFrame": 964,
           "highlightColor": null
         },
         {
@@ -1947,8 +1947,8 @@
           "cleanWord": "जितना",
           "startSec": 32.56,
           "endSec": 32.74,
-          "startFrame": 1954,
-          "endFrame": 1964,
+          "startFrame": 977,
+          "endFrame": 982,
           "highlightColor": null
         },
         {
@@ -1956,8 +1956,8 @@
           "cleanWord": "ज़्यादा",
           "startSec": 32.74,
           "endSec": 33.16,
-          "startFrame": 1964,
-          "endFrame": 1990,
+          "startFrame": 982,
+          "endFrame": 995,
           "highlightColor": null
         }
       ]
@@ -1968,16 +1968,16 @@
       "text": "सहते हैं,",
       "startSec": 33.16,
       "endSec": 33.66,
-      "startFrame": 1990,
-      "endFrame": 2020,
+      "startFrame": 995,
+      "endFrame": 1010,
       "words": [
         {
           "word": "सहते",
           "cleanWord": "सहते",
           "startSec": 33.16,
           "endSec": 33.56,
-          "startFrame": 1990,
-          "endFrame": 2014,
+          "startFrame": 995,
+          "endFrame": 1007,
           "highlightColor": null
         },
         {
@@ -1985,8 +1985,8 @@
           "cleanWord": "हैं",
           "startSec": 33.56,
           "endSec": 33.66,
-          "startFrame": 2014,
-          "endFrame": 2020,
+          "startFrame": 1007,
+          "endFrame": 1010,
           "highlightColor": null
         }
       ]
@@ -1997,16 +1997,16 @@
       "text": "उसे उतना यकीन",
       "startSec": 33.66,
       "endSec": 34.76,
-      "startFrame": 2020,
-      "endFrame": 2086,
+      "startFrame": 1010,
+      "endFrame": 1043,
       "words": [
         {
           "word": "उसे",
           "cleanWord": "उसे",
           "startSec": 33.66,
           "endSec": 33.96,
-          "startFrame": 2020,
-          "endFrame": 2038,
+          "startFrame": 1010,
+          "endFrame": 1019,
           "highlightColor": null
         },
         {
@@ -2014,8 +2014,8 @@
           "cleanWord": "उतना",
           "startSec": 33.96,
           "endSec": 34.42,
-          "startFrame": 2038,
-          "endFrame": 2065,
+          "startFrame": 1019,
+          "endFrame": 1033,
           "highlightColor": null
         },
         {
@@ -2023,8 +2023,8 @@
           "cleanWord": "यकीन",
           "startSec": 34.42,
           "endSec": 34.76,
-          "startFrame": 2065,
-          "endFrame": 2086,
+          "startFrame": 1033,
+          "endFrame": 1043,
           "highlightColor": null
         }
       ]
@@ -2035,16 +2035,16 @@
       "text": "हो जाता है",
       "startSec": 34.76,
       "endSec": 35.28,
-      "startFrame": 2086,
-      "endFrame": 2117,
+      "startFrame": 1043,
+      "endFrame": 1058,
       "words": [
         {
           "word": "हो",
           "cleanWord": "हो",
           "startSec": 34.76,
           "endSec": 34.9,
-          "startFrame": 2086,
-          "endFrame": 2094,
+          "startFrame": 1043,
+          "endFrame": 1047,
           "highlightColor": null
         },
         {
@@ -2052,8 +2052,8 @@
           "cleanWord": "जाता",
           "startSec": 34.9,
           "endSec": 35.18,
-          "startFrame": 2094,
-          "endFrame": 2111,
+          "startFrame": 1047,
+          "endFrame": 1055,
           "highlightColor": null
         },
         {
@@ -2061,8 +2061,8 @@
           "cleanWord": "है",
           "startSec": 35.18,
           "endSec": 35.28,
-          "startFrame": 2111,
-          "endFrame": 2117,
+          "startFrame": 1055,
+          "endFrame": 1058,
           "highlightColor": null
         }
       ]
@@ -2073,16 +2073,16 @@
       "text": "कि आप कहीं",
       "startSec": 35.28,
       "endSec": 35.9,
-      "startFrame": 2117,
-      "endFrame": 2154,
+      "startFrame": 1058,
+      "endFrame": 1077,
       "words": [
         {
           "word": "कि",
           "cleanWord": "कि",
           "startSec": 35.28,
           "endSec": 35.4,
-          "startFrame": 2117,
-          "endFrame": 2124,
+          "startFrame": 1058,
+          "endFrame": 1062,
           "highlightColor": null
         },
         {
@@ -2090,8 +2090,8 @@
           "cleanWord": "आप",
           "startSec": 35.4,
           "endSec": 35.54,
-          "startFrame": 2124,
-          "endFrame": 2132,
+          "startFrame": 1062,
+          "endFrame": 1066,
           "highlightColor": null
         },
         {
@@ -2099,8 +2099,8 @@
           "cleanWord": "कहीं",
           "startSec": 35.54,
           "endSec": 35.9,
-          "startFrame": 2132,
-          "endFrame": 2154,
+          "startFrame": 1066,
+          "endFrame": 1077,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -2111,16 +2111,16 @@
       "text": "नहीं जाएंगे।",
       "startSec": 35.9,
       "endSec": 36.555,
-      "startFrame": 2154,
-      "endFrame": 2193,
+      "startFrame": 1077,
+      "endFrame": 1097,
       "words": [
         {
           "word": "नहीं",
           "cleanWord": "नहीं",
           "startSec": 35.9,
           "endSec": 35.98,
-          "startFrame": 2154,
-          "endFrame": 2159,
+          "startFrame": 1077,
+          "endFrame": 1079,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -2128,8 +2128,8 @@
           "cleanWord": "जाएंगे",
           "startSec": 36.34,
           "endSec": 36.555,
-          "startFrame": 2180,
-          "endFrame": 2193,
+          "startFrame": 1090,
+          "endFrame": 1097,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -2140,16 +2140,16 @@
       "text": "याद रखना,",
       "startSec": 36.5,
       "endSec": 37.24,
-      "startFrame": 2190,
-      "endFrame": 2234,
+      "startFrame": 1095,
+      "endFrame": 1117,
       "words": [
         {
           "word": "याद",
           "cleanWord": "याद",
           "startSec": 36.5,
           "endSec": 36.8,
-          "startFrame": 2190,
-          "endFrame": 2208,
+          "startFrame": 1095,
+          "endFrame": 1104,
           "highlightColor": "#FFD700"
         },
         {
@@ -2157,8 +2157,8 @@
           "cleanWord": "रखना",
           "startSec": 36.8,
           "endSec": 37.24,
-          "startFrame": 2208,
-          "endFrame": 2234,
+          "startFrame": 1104,
+          "endFrame": 1117,
           "highlightColor": "#FFD700"
         }
       ]
@@ -2169,16 +2169,16 @@
       "text": "बीता हुआ वक्त",
       "startSec": 37.24,
       "endSec": 38.16,
-      "startFrame": 2234,
-      "endFrame": 2290,
+      "startFrame": 1117,
+      "endFrame": 1145,
       "words": [
         {
           "word": "बीता",
           "cleanWord": "बीता",
           "startSec": 37.24,
           "endSec": 37.7,
-          "startFrame": 2234,
-          "endFrame": 2262,
+          "startFrame": 1117,
+          "endFrame": 1131,
           "highlightColor": "#FFD700"
         },
         {
@@ -2186,8 +2186,8 @@
           "cleanWord": "हुआ",
           "startSec": 37.7,
           "endSec": 37.88,
-          "startFrame": 2262,
-          "endFrame": 2273,
+          "startFrame": 1131,
+          "endFrame": 1136,
           "highlightColor": "#FFD700"
         },
         {
@@ -2195,8 +2195,8 @@
           "cleanWord": "वक्त",
           "startSec": 37.88,
           "endSec": 38.16,
-          "startFrame": 2273,
-          "endFrame": 2290,
+          "startFrame": 1136,
+          "endFrame": 1145,
           "highlightColor": "#FFD700"
         }
       ]
@@ -2207,16 +2207,16 @@
       "text": "रुकने से वापस",
       "startSec": 38.16,
       "endSec": 39.12,
-      "startFrame": 2290,
-      "endFrame": 2347,
+      "startFrame": 1145,
+      "endFrame": 1174,
       "words": [
         {
           "word": "रुकने",
           "cleanWord": "रुकने",
           "startSec": 38.16,
           "endSec": 38.56,
-          "startFrame": 2290,
-          "endFrame": 2314,
+          "startFrame": 1145,
+          "endFrame": 1157,
           "highlightColor": null
         },
         {
@@ -2224,8 +2224,8 @@
           "cleanWord": "से",
           "startSec": 38.56,
           "endSec": 38.7,
-          "startFrame": 2314,
-          "endFrame": 2322,
+          "startFrame": 1157,
+          "endFrame": 1161,
           "highlightColor": null
         },
         {
@@ -2233,8 +2233,8 @@
           "cleanWord": "वापस",
           "startSec": 38.7,
           "endSec": 39.12,
-          "startFrame": 2322,
-          "endFrame": 2347,
+          "startFrame": 1161,
+          "endFrame": 1174,
           "highlightColor": null
         }
       ]
@@ -2245,16 +2245,16 @@
       "text": "नहीं आता।",
       "startSec": 39.12,
       "endSec": 39.7,
-      "startFrame": 2347,
-      "endFrame": 2382,
+      "startFrame": 1174,
+      "endFrame": 1191,
       "words": [
         {
           "word": "नहीं",
           "cleanWord": "नहीं",
           "startSec": 39.12,
           "endSec": 39.32,
-          "startFrame": 2347,
-          "endFrame": 2359,
+          "startFrame": 1174,
+          "endFrame": 1180,
           "highlightColor": null
         },
         {
@@ -2262,8 +2262,8 @@
           "cleanWord": "आता",
           "startSec": 39.32,
           "endSec": 39.7,
-          "startFrame": 2359,
-          "endFrame": 2382,
+          "startFrame": 1180,
+          "endFrame": 1191,
           "highlightColor": null
         }
       ]
@@ -2274,16 +2274,16 @@
       "text": "आप पुराना नुकसान",
       "startSec": 39.7,
       "endSec": 40.78,
-      "startFrame": 2382,
-      "endFrame": 2447,
+      "startFrame": 1191,
+      "endFrame": 1223,
       "words": [
         {
           "word": "आप",
           "cleanWord": "आप",
           "startSec": 39.7,
           "endSec": 39.86,
-          "startFrame": 2382,
-          "endFrame": 2392,
+          "startFrame": 1191,
+          "endFrame": 1196,
           "highlightColor": null
         },
         {
@@ -2291,8 +2291,8 @@
           "cleanWord": "पुराना",
           "startSec": 39.86,
           "endSec": 40.4,
-          "startFrame": 2392,
-          "endFrame": 2424,
+          "startFrame": 1196,
+          "endFrame": 1212,
           "highlightColor": "#FF2A2A"
         },
         {
@@ -2300,8 +2300,8 @@
           "cleanWord": "नुकसान",
           "startSec": 40.4,
           "endSec": 40.78,
-          "startFrame": 2424,
-          "endFrame": 2447,
+          "startFrame": 1212,
+          "endFrame": 1223,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -2312,16 +2312,16 @@
       "text": "बचाने के चक्कर",
       "startSec": 40.78,
       "endSec": 41.5,
-      "startFrame": 2447,
-      "endFrame": 2490,
+      "startFrame": 1223,
+      "endFrame": 1245,
       "words": [
         {
           "word": "बचाने",
           "cleanWord": "बचाने",
           "startSec": 40.78,
           "endSec": 41.2,
-          "startFrame": 2447,
-          "endFrame": 2472,
+          "startFrame": 1223,
+          "endFrame": 1236,
           "highlightColor": null
         },
         {
@@ -2329,8 +2329,8 @@
           "cleanWord": "के",
           "startSec": 41.2,
           "endSec": 41.3,
-          "startFrame": 2472,
-          "endFrame": 2478,
+          "startFrame": 1236,
+          "endFrame": 1239,
           "highlightColor": null
         },
         {
@@ -2338,8 +2338,8 @@
           "cleanWord": "चक्कर",
           "startSec": 41.3,
           "endSec": 41.5,
-          "startFrame": 2478,
-          "endFrame": 2490,
+          "startFrame": 1239,
+          "endFrame": 1245,
           "highlightColor": null
         }
       ]
@@ -2350,16 +2350,16 @@
       "text": "में अपना आने",
       "startSec": 41.525,
       "endSec": 42.64,
-      "startFrame": 2492,
-      "endFrame": 2558,
+      "startFrame": 1246,
+      "endFrame": 1279,
       "words": [
         {
           "word": "में",
           "cleanWord": "में",
           "startSec": 41.525,
           "endSec": 41.555,
-          "startFrame": 2492,
-          "endFrame": 2493,
+          "startFrame": 1246,
+          "endFrame": 1247,
           "highlightColor": null
         },
         {
@@ -2367,8 +2367,8 @@
           "cleanWord": "अपना",
           "startSec": 41.52,
           "endSec": 42.32,
-          "startFrame": 2493,
-          "endFrame": 2539,
+          "startFrame": 1246,
+          "endFrame": 1270,
           "highlightColor": null
         },
         {
@@ -2376,8 +2376,8 @@
           "cleanWord": "आने",
           "startSec": 42.32,
           "endSec": 42.64,
-          "startFrame": 2539,
-          "endFrame": 2558,
+          "startFrame": 1270,
+          "endFrame": 1279,
           "highlightColor": "#FFD700"
         }
       ]
@@ -2388,16 +2388,16 @@
       "text": "वाला कल भी",
       "startSec": 42.64,
       "endSec": 43.42,
-      "startFrame": 2558,
-      "endFrame": 2605,
+      "startFrame": 1279,
+      "endFrame": 1303,
       "words": [
         {
           "word": "वाला",
           "cleanWord": "वाला",
           "startSec": 42.64,
           "endSec": 42.9,
-          "startFrame": 2558,
-          "endFrame": 2574,
+          "startFrame": 1279,
+          "endFrame": 1287,
           "highlightColor": "#FFD700"
         },
         {
@@ -2405,8 +2405,8 @@
           "cleanWord": "कल",
           "startSec": 42.9,
           "endSec": 43.22,
-          "startFrame": 2574,
-          "endFrame": 2593,
+          "startFrame": 1287,
+          "endFrame": 1297,
           "highlightColor": "#FFD700"
         },
         {
@@ -2414,8 +2414,8 @@
           "cleanWord": "भी",
           "startSec": 43.22,
           "endSec": 43.42,
-          "startFrame": 2593,
-          "endFrame": 2605,
+          "startFrame": 1297,
+          "endFrame": 1303,
           "highlightColor": null
         }
       ]
@@ -2426,16 +2426,16 @@
       "text": "हार रहे हैं।",
       "startSec": 43.42,
       "endSec": 43.92,
-      "startFrame": 2605,
-      "endFrame": 2635,
+      "startFrame": 1303,
+      "endFrame": 1318,
       "words": [
         {
           "word": "हार",
           "cleanWord": "हार",
           "startSec": 43.42,
           "endSec": 43.8,
-          "startFrame": 2605,
-          "endFrame": 2628,
+          "startFrame": 1303,
+          "endFrame": 1314,
           "highlightColor": null
         },
         {
@@ -2443,8 +2443,8 @@
           "cleanWord": "रहे",
           "startSec": 43.825,
           "endSec": 43.855,
-          "startFrame": 2630,
-          "endFrame": 2631,
+          "startFrame": 1315,
+          "endFrame": 1316,
           "highlightColor": null
         },
         {
@@ -2452,8 +2452,8 @@
           "cleanWord": "हैं",
           "startSec": 43.8,
           "endSec": 43.92,
-          "startFrame": 2631,
-          "endFrame": 2635,
+          "startFrame": 1314,
+          "endFrame": 1318,
           "highlightColor": null
         }
       ]
@@ -2464,16 +2464,16 @@
       "text": "दिमाग इसी डर",
       "startSec": 43.92,
       "endSec": 44.98,
-      "startFrame": 2635,
-      "endFrame": 2699,
+      "startFrame": 1318,
+      "endFrame": 1349,
       "words": [
         {
           "word": "दिमाग",
           "cleanWord": "दिमाग",
           "startSec": 43.92,
           "endSec": 44.4,
-          "startFrame": 2635,
-          "endFrame": 2664,
+          "startFrame": 1318,
+          "endFrame": 1332,
           "highlightColor": null
         },
         {
@@ -2481,8 +2481,8 @@
           "cleanWord": "इसी",
           "startSec": 44.4,
           "endSec": 44.78,
-          "startFrame": 2664,
-          "endFrame": 2687,
+          "startFrame": 1332,
+          "endFrame": 1343,
           "highlightColor": null
         },
         {
@@ -2490,8 +2490,8 @@
           "cleanWord": "डर",
           "startSec": 44.78,
           "endSec": 44.98,
-          "startFrame": 2687,
-          "endFrame": 2699,
+          "startFrame": 1343,
+          "endFrame": 1349,
           "highlightColor": "#FF2A2A"
         }
       ]
@@ -2502,16 +2502,16 @@
       "text": "को प्यार समझ",
       "startSec": 44.98,
       "endSec": 45.96,
-      "startFrame": 2699,
-      "endFrame": 2758,
+      "startFrame": 1349,
+      "endFrame": 1379,
       "words": [
         {
           "word": "को",
           "cleanWord": "को",
           "startSec": 44.98,
           "endSec": 45.16,
-          "startFrame": 2699,
-          "endFrame": 2710,
+          "startFrame": 1349,
+          "endFrame": 1355,
           "highlightColor": null
         },
         {
@@ -2519,8 +2519,8 @@
           "cleanWord": "प्यार",
           "startSec": 45.16,
           "endSec": 45.52,
-          "startFrame": 2710,
-          "endFrame": 2731,
+          "startFrame": 1355,
+          "endFrame": 1366,
           "highlightColor": null
         },
         {
@@ -2528,8 +2528,8 @@
           "cleanWord": "समझ",
           "startSec": 45.52,
           "endSec": 45.96,
-          "startFrame": 2731,
-          "endFrame": 2758,
+          "startFrame": 1366,
+          "endFrame": 1379,
           "highlightColor": null
         }
       ]
@@ -2540,16 +2540,16 @@
       "text": "लेता है,",
       "startSec": 45.96,
       "endSec": 46.26,
-      "startFrame": 2758,
-      "endFrame": 2776,
+      "startFrame": 1379,
+      "endFrame": 1388,
       "words": [
         {
           "word": "लेता",
           "cleanWord": "लेता",
           "startSec": 45.96,
           "endSec": 46.2,
-          "startFrame": 2758,
-          "endFrame": 2772,
+          "startFrame": 1379,
+          "endFrame": 1386,
           "highlightColor": null
         },
         {
@@ -2557,8 +2557,8 @@
           "cleanWord": "है",
           "startSec": 46.2,
           "endSec": 46.26,
-          "startFrame": 2772,
-          "endFrame": 2776,
+          "startFrame": 1386,
+          "endFrame": 1388,
           "highlightColor": null
         }
       ]
@@ -2569,16 +2569,16 @@
       "text": "और ठीक",
       "startSec": 46.26,
       "endSec": 46.7,
-      "startFrame": 2776,
-      "endFrame": 2802,
+      "startFrame": 1388,
+      "endFrame": 1401,
       "words": [
         {
           "word": "और",
           "cleanWord": "और",
           "startSec": 46.26,
           "endSec": 46.4,
-          "startFrame": 2776,
-          "endFrame": 2784,
+          "startFrame": 1388,
+          "endFrame": 1392,
           "highlightColor": null
         },
         {
@@ -2586,8 +2586,8 @@
           "cleanWord": "ठीक",
           "startSec": 46.4,
           "endSec": 46.7,
-          "startFrame": 2784,
-          "endFrame": 2802,
+          "startFrame": 1392,
+          "endFrame": 1401,
           "highlightColor": null
         }
       ]

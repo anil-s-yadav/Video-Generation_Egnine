@@ -5,7 +5,7 @@ export const LeavePeoplePsycologyThumb: React.FC = () => {
   return (
     <ViralThumbnail
       clipSrc="leave-people-psycology/clips/01_hook_unable_to_leave.mp4"
-      clipStartFrom={36}
+      clipStartFrom={18}
       mediaScale={1.06}
       mediaFilter="contrast(1.18) saturate(1.22) brightness(1.04)"
       accentColor="#FF2A2A"

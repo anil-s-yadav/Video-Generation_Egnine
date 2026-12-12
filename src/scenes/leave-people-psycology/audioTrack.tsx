@@ -3,10 +3,12 @@ import { Audio, Sequence, interpolate, staticFile } from "remotion";
 import { getBgmSrc } from "../../engine";
 import timelineData from "../../data/leave_people_psycology_timeline.json";
 
+const FPS = timelineData.fps || 30;
 const TOTAL_FRAMES = timelineData.totalFrames;
 const CLIP06_START = timelineData.scenes[5].startFrame; // "लेकिन असली झटका अब है"
 const CLIP08_START = timelineData.scenes[7].startFrame; // "याद रखना"
 const CLIP09_START = timelineData.scenes[8].startFrame; // Tension returns into Clip 10
+const fSec = (s: number) => Math.max(1, Math.round(s * FPS));
 
 /**
  * Isolated Audio Mix for LeavePeoplePsycologyShort (Sunk Cost Fallacy):
@@ -30,7 +32,7 @@ export const LeavePeopleAudioTrack: React.FC = () => {
           volume={(f) =>
             interpolate(
               f,
-              [Math.max(0, CLIP06_START - 12), CLIP06_START],
+              [Math.max(0, CLIP06_START - fSec(0.2)), CLIP06_START],
               [0.115, 0.04],
               { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
             )
@@ -47,7 +49,7 @@ export const LeavePeopleAudioTrack: React.FC = () => {
           volume={(f) =>
             interpolate(
               f,
-              [0, 14, 38, Math.max(40, CLIP08_START - CLIP06_START - 12), CLIP08_START - CLIP06_START],
+              [0, fSec(0.23), fSec(0.63), Math.max(fSec(0.66), CLIP08_START - CLIP06_START - fSec(0.2)), CLIP08_START - CLIP06_START],
               [0.09, 0.145, 0.105, 0.105, 0.03],
               { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
             )
@@ -63,7 +65,7 @@ export const LeavePeopleAudioTrack: React.FC = () => {
           volume={(f) =>
             interpolate(
               f,
-              [0, 12, Math.max(14, CLIP09_START - CLIP08_START - 10), CLIP09_START - CLIP08_START],
+              [0, fSec(0.2), Math.max(fSec(0.24), CLIP09_START - CLIP08_START - fSec(0.16)), CLIP09_START - CLIP08_START],
               [0.06, 0.125, 0.125, 0.05],
               { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
             )
@@ -79,7 +81,7 @@ export const LeavePeopleAudioTrack: React.FC = () => {
           volume={(f) =>
             interpolate(
               f,
-              [0, 18, Math.max(20, TOTAL_FRAMES - CLIP09_START - 60), TOTAL_FRAMES - CLIP09_START],
+              [0, fSec(0.3), Math.max(fSec(0.34), TOTAL_FRAMES - CLIP09_START - fSec(1.0)), TOTAL_FRAMES - CLIP09_START],
               [0.075, 0.105, 0.12, 0.14],
               { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
             )

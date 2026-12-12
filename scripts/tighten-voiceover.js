@@ -43,7 +43,7 @@ const maxPauseSec = getNum("--max-pause=", 0.1);
 const targetPauseSec = Math.min(maxPauseSec, Math.max(0.02, getNum("--target-pause=", 0.08)));
 const noiseDb = getNum("--noise=", -34);
 const rate = Math.min(1.35, Math.max(0.8, getNum("--rate=", 1.2)));
-const fps = getNum("--fps=", 60);
+const fps = getNum("--fps=", 30);
 const safetyPadSec = getNum("--pad=", 0.09);
 const dryRun = args.includes("--dry-run");
 const noMp3 = args.includes("--no-mp3");
