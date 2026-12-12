@@ -145,7 +145,7 @@ def detect_encoder(ffmpeg_bin: str | None) -> tuple[str, list[str], bool]:
                 if enc == "h264_qsv":
                     return enc, ["-c:v", "h264_qsv", "-preset", "faster", "-global_quality", "20", "-pix_fmt", "nv12"], True
                 if enc == "h264_amf":
-                    return enc, ["-c:v", "h264_amf", "-quality", "balanced", "-qp_i", "20", "-qp_p", "20", "-pix_fmt", "yuv420p"], True
+                    return enc, ["-c:v", "h264_amf", "-usage", "transcoding", "-quality", "speed", "-rc", "cqp", "-qp_i", "20", "-qp_p", "20", "-pix_fmt", "yuv420p"], True
                 if enc == "h264_videotoolbox":
                     return enc, ["-c:v", "h264_videotoolbox", "-q:v", "65", "-pix_fmt", "yuv420p"], True
 
@@ -275,6 +275,17 @@ def load_jobs(args: argparse.Namespace) -> list[ClipJob]:
     return jobs
 
 
+def veo_crop_filter(crop_mode: str, w: int, h: int) -> str | None:
+    if crop_mode == "veo":
+        if w == 1080 and h == 1920:
+            return "crop=1016:1806:32:22"
+        if w == 720 and h == 1280:
+            return "crop=678:1204:21:15"
+    elif ":" in crop_mode:
+        return f"crop={crop_mode}"
+    return None
+
+
 def build_ffmpeg_filter(job: ClipJob, w: int, h: int, dur: float) -> str:
     end_sec = max(job.trim_start + 1.0, dur - job.trim_end)
     parts: list[str] = [
@@ -286,13 +297,11 @@ def build_ffmpeg_filter(job: ClipJob, w: int, h: int, dur: float) -> str:
         x0, y0, x1, y1 = job.star_box
         parts.append(f"delogo=x={x0}:y={y0}:w={max(8, x1 - x0)}:h={max(8, y1 - y0)}")
 
-    # Crop out bottom-right Veo mark cleanly when clip is standard 1080x1920 vertical
-    if job.crop_mode == "veo" and w == 1080 and h == 1920:
-        parts.append("crop=1016:1806:32:22")
-    elif ":" in job.crop_mode:
-        parts.append(f"crop={job.crop_mode}")
+    crop_expr = veo_crop_filter(job.crop_mode, w, h)
+    if crop_expr:
+        parts.append(crop_expr)
 
-    parts.append(f"scale={W}:{H}:flags=bilinear")
+    parts.append(f"scale={W}:{H}:flags=lanczos")
     parts.append(f"fps={job.fps}")
     return ",".join(parts)
 
@@ -315,12 +324,13 @@ def process_one_ffmpeg(job: ClipJob, ffmpeg_bin: str, ffprobe_bin: str, enc_args
             if job.star_box
             else ""
         )
-        crop = "crop=1016:1806:32:22," if (job.crop_mode == "veo" and w == 1080 and h == 1920) else (f"crop={job.crop_mode}," if ":" in job.crop_mode else "")
+        crop_expr = veo_crop_filter(job.crop_mode, w, h)
+        crop = f"{crop_expr}," if crop_expr else ""
         vf = (
             f"trim=start={job.trim_start:.3f}:end={end_sec:.3f},setpts=PTS-STARTPTS,"
             + delogo
             + crop
-            + f"scale={W}:{H}:flags=bilinear,loop=loop=1:size={seg_frames}:start=0,"
+            + f"scale={W}:{H}:flags=lanczos,loop=loop=1:size={seg_frames}:start=0,"
             + f"setpts=(N/({src_fps:.4f}*{job.speed:.4f})/TB),"
             + f"fps={job.fps},trim=duration={job.min_out_sec:.3f}"
         )
@@ -337,7 +347,7 @@ def process_one_ffmpeg(job: ClipJob, ffmpeg_bin: str, ffprobe_bin: str, enc_args
         "-an",
         *enc_args,
         "-g",
-        str(job.fps),
+        str(max(12, job.fps // 2)),
         "-bf",
         "0",
         "-movflags",

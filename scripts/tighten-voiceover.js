@@ -18,12 +18,10 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { execFileSync, spawnSync } = require("node:child_process");
+const { findSystemFfmpegBinaries } = require("./lib/media-tools");
 
 const ROOT = path.resolve(__dirname, "..");
-const FFMPEG = path.join(ROOT, "node_modules", "@remotion", "compositor-win32-x64-msvc", "ffmpeg.exe");
-const FFPROBE = path.join(ROOT, "node_modules", "@remotion", "compositor-win32-x64-msvc", "ffprobe.exe");
-const ffmpegBin = fs.existsSync(FFMPEG) ? FFMPEG : "ffmpeg";
-const ffprobeBin = fs.existsSync(FFPROBE) ? FFPROBE : "ffprobe";
+const { ffmpegBin, ffprobeBin } = findSystemFfmpegBinaries(ROOT);
 
 const args = process.argv.slice(2);
 const targetArg = args.find((a) => !a.startsWith("--"));

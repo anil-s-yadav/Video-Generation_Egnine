@@ -66,6 +66,9 @@ import {
   RV_FPS,
   RV_TOTAL_FRAMES,
 } from "./scenes/real-value-psychology/timeline";
+import { LeavePeoplePsycologyShort } from "./scenes/leave-people-psycology/LeavePeoplePsycologyShort";
+import { LeavePeoplePsycologyThumb } from "./scenes/leave-people-psycology/LeavePeoplePsycologyThumb";
+import leavePeopleTimeline from "./data/leave_people_psycology_timeline.json";
 // __AUTO_EPISODE_IMPORTS__
 
 export const RemotionRoot: React.FC = () => {
@@ -78,6 +81,21 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       {/* __AUTO_EPISODES__ */}
+      {/* --- Dark Psychology: Sunk Cost Fallacy Short (1080x1920, 60fps) --- */}
+      <Composition
+        id="LeavePeoplePsycologyShort"
+        component={LeavePeoplePsycologyShort}
+        durationInFrames={leavePeopleTimeline.totalFrames}
+        fps={leavePeopleTimeline.fps}
+        width={1080}
+        height={1920}
+      />
+      <Still
+        id="LeavePeoplePsycologyThumb"
+        component={LeavePeoplePsycologyThumb}
+        width={1080}
+        height={1920}
+      />
       {/* --- Dark Psychology: Real Value / Benjamin Franklin Effect Short (1080x1920, 60fps) --- */}
       <Composition
         id="RealValuePsychologyShort"
@@ -287,8 +305,6 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
-
-      {/* __AUTO_EPISODES__ */}
 
       {/* --- Episode: Last GTA Short (1080x1920 Broadcast Grade) --- */}
       <Composition
